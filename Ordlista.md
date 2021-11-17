@@ -1,9 +1,13 @@
-# Git
+## Git
 
-# GitHub
+Git är ett versionshanteringssystem.
 
-# WSL
+### GitHub
 
-# Linux
+GitHub är ett företag som tillgodoser git-tjänster, m.m.
 
-# Docker
+## WSL
+
+## Linux
+
+## Docker
