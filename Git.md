@@ -9,7 +9,7 @@
 - `git commit`
 - `git commit -m "meddelande"`
 
-
+```
     bjorn@LAPTOP-VCMMV9IR:/mnt/c/Users/Björn Pettersson/src/wiki.wiki$ git push
     Enter passphrase for key '/home/bjorn/.ssh/id_rsa':
     Enumerating objects: 5, done.
@@ -20,6 +20,7 @@
     Total 3 (delta 0), reused 0 (delta 0)
     To github.com:zocom-bjorn-pettersson/wiki.wiki.git
     71a5510..427c8c1  master -> master
+```
 
 ### Git status
 
